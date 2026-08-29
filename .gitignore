@@ -1,0 +1,11 @@
+# simulation artifacts
+*.vvp
+*.vcd
+
+# docs that stay local
+spec/
+explanations/
+
+# claude
+CLAUDE.md
+.claude/
